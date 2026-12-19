@@ -1,0 +1,14 @@
+name: hermie-device
+label: Hermie devices
+kind: standalone
+version: 0.14.0
+description: Support Hermie reply formats, optional encrypted wallet management, and app-authorized iPhone/iPad and Mac tools.
+provides_tools:
+  - hermie_mac
+  - hermie_phone
+  - hermie_phone_browser
+  - hermie_wallet
+provides_hooks:
+  - pre_llm_call
+  - pre_tool_call
+  - post_tool_call
